@@ -1,7 +1,10 @@
 <p align=center>
-<img src="https://i.postimg.cc/XvZmQ4mn/sirius.gif">
-<p align=center>
-  <img src="https://github.com/420biteme/420biteme/blob/89245006bd4db46ec23b8588a1f3034897152ee7/paws.png" width=400 height=650>
+<i> The great black dog gave a joyful bark and gamboled around them, snapping at pigeons, and chasing its own tail. </i>
+  <br></br>
+<img src="https://i.postimg.cc/bJcCgb1b/marauders.jpg">
+  <br></br>
+<i> Sirius had been trapped inside for a very long time. </i>  
+</p>
 
   <div align = center>
     
